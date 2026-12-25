@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(22, 166, 177);
+}
+h1{
+    color: orangered;
+}
+h3{
+    text-decoration: underline;
+    color: rgb(0, 0, 0);
+}
+.box1{
+    color: brown;
+    background-color: chocolate;
+    margin-top: 30px;
+    border-radius: 10%;
+    margin-left: 23%;
+    margin-right: 23%;
+    
+}
+body{text-align: center;}
+
+.img{
+    border-radius: 100%;
+}
+.box3{
+    background-color: rgb(255, 255, 255);
+    border-radius: 10%;
+    background-size: 5%;
+}
+.box2{
+    margin-left: 20%;
+    margin-right: 20%;
+}
